@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Joyful Surprises - Kids Birthday Gifts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-logo">JS</div>
+      <div>
+        <h1>Joyful Surprises</h1>
+        <p>Kids birthday gifts 🎁</p>
+      </div>
+    </div>
+    <button id="cart-btn" class="pill-btn pill-btn-dark">
+      🛒 <span id="cart-count">0</span>
+    </button>
+  </header>
+
+  <!-- Hero section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Colourful gifts for happy kids</h2>
+      <p>Chest bags, lunchbags, duffle bags, keychains & DIY kits for birthdays and return gifts.</p>
+      <a
+        href="https://wa.me/911234567890?text=Hi%20Joyful%20Surprises,%20I%20want%20to%20know%20more%20about%20your%20kids%20gifts."
+        target="_blank"
+        class="pill-btn pill-btn-light hero-btn"
+      >
+        Chat on WhatsApp 💬
+      </a>
+      <div class="hero-badges">
+        <span>🚚 Fast dispatch</span>
+        <span>🧒 Kid-friendly designs</span>
+        <span>⭐ Trusted small business</span>
+      </div>
+    </div>
+    <div class="hero-avatar"></div>
+  </section>
+
+  <!-- Secure / trust section -->
+  <section class="trust">
+    <div class="trust-item">
+      <span class="trust-icon">🔒</span>
+      <div>
+        <h3>Secure & easy payments</h3>
+        <p>UPI, bank transfer & wallet accepted. Order confirmed on WhatsApp.</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">✅</span>
+      <div>
+        <h3>Quality checked products</h3>
+        <p>Good fabric, cute prints and kid-safe materials.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="main">
+    <!-- Bags section -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Bags</h2>
+        <span class="section-tag">Chest • Lunch • Duffle</span>
+      </div>
+      <div class="product-list" id="bags-list"></div>
+    </section>
+
+    <!-- All items section -->
+    <section class="section">
+      <div class="section-header">
+        <h2>All items</h2>
+        <span class="section-tag">Keychains • DIY kits & more</span>
+      </div>
+      <div class="product-list" id="all-items-list"></div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Customer love 💗</h2>
+      </div>
+      <div class="reviews">
+        <article class="review-card">
+          <p>“Birthday return gifts ke liye sabse cute bags mil gaye. Quality bhi bohot achhi thi.”</p>
+          <div class="review-meta">
+            <span>⭐️⭐️⭐️⭐️⭐️</span>
+            <span>Neha, Delhi</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <p>“Kids ko unicorn & cartoon prints bohot pasand aaye. Packing bhi clean thi.”</p>
+          <div class="review-meta">
+            <span>⭐️⭐️⭐️⭐️⭐️</span>
+            <span>Rohan, Mumbai</span>
+          </div>
+        </article>
+      </div>
+      <a
+        href="https://wa.me/911234567890?text=Hi%20Joyful%20Surprises,%20I%20want%20to%20share%20my%20review."
+        target="_blank"
+        class="pill-btn pill-btn-outline"
+      >
+        Share your review on WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <!-- Cart sidebar -->
+  <aside id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="close-cart" class="icon-btn">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span>₹<span id="cart-total">0</span></span>
+      </div>
+      <button id="checkout-btn" class="pill-btn pill-btn-light full-width">
+        Checkout on WhatsApp 💬
+      </button>
+      <p class="cart-note">
+        Payment link & address confirmation WhatsApp chat me milega.  
+      </p>
+    </div>
+  </aside>
+
+  <!-- Image preview modal -->
+  <div id="image-modal" class="image-modal">
+    <div class="image-modal-backdrop" id="image-modal-backdrop"></div>
+    <div class="image-modal-content">
+      <button id="image-modal-close" class="icon-btn close-modal-btn">✕</button>
+      <img id="image-modal-img" src="" alt="Preview" />
+      <p id="image-modal-title"></p>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp button -->
+  <a
+    href="https://wa.me/911234567890?text=Hi%20Joyful%20Surprises,%20I%20want%20to%20order%20kids%20gifts."
+    target="_blank"
+    class="whatsapp-float"
+  >
+    💬
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
